@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Chapter 19: Digestive System">
+  <rect width="960" height="720" fill="#ffffff" />
+  <rect x="0" y="0" width="960" height="92" fill="#fff7ed" />
+  <text x="480" y="44" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#9a3412">Chapter 19: Digestive System</text>
+  <text x="480" y="72" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#c2410c">Alimentary Canal, Accessory Organs &amp; Skin Nutrition Connection (Page 141)</text>
+
+  <!-- Step-by-Step Vertical Alimentary Tract Diagram -->
+  <g transform="translate(46, 118)" font-family="Inter, Arial, sans-serif">
+    <!-- Left Column: Visual Organ Flow -->
+    <rect width="430" height="476" rx="20" fill="#fffbeb" stroke="#fde68a" stroke-width="2" />
+    <text x="215" y="34" text-anchor="middle" font-size="17" font-weight="800" fill="#92400e">Digestive Tract Pathway</text>
+
+    <!-- Mouth -->
+    <rect x="135" y="54" width="160" height="42" rx="21" fill="#fbcfe8" stroke="#be185d" stroke-width="2.5" />
+    <text x="215" y="80" text-anchor="middle" font-size="14" font-weight="800" fill="#831843">1. Mouth &amp; Saliva</text>
+    <line x1="215" y1="96" x2="215" y2="122" stroke="#c2410c" stroke-width="4" />
+
+    <!-- Esophagus -->
+    <rect x="155" y="122" width="120" height="36" rx="12" fill="#fed7aa" stroke="#c2410c" stroke-width="2" />
+    <text x="215" y="145" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7c2d12">2. Esophagus</text>
+    <line x1="215" y1="158" x2="215" y2="184" stroke="#c2410c" stroke-width="4" />
+
+    <!-- Liver & Stomach Row -->
+    <path d="M40,188 L142,188 L128,242 L40,224 Z" fill="#b91c1c" opacity="0.85" />
+    <text x="86" y="216" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ffffff">Liver</text>
+    <circle cx="114" cy="248" r="14" fill="#16a34a" />
+    <text x="64" y="264" font-size="11" font-weight="700" fill="#15803d">Gallbladder</text>
+
+    <path d="M188,184 C264,178 308,212 292,254 C276,288 188,284 184,244 Z" fill="#fb923c" stroke="#9a3412" stroke-width="2.5" />
+    <text x="238" y="236" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">3. Stomach</text>
+    <!-- Pancreas -->
+    <rect x="288" y="264" width="114" height="30" rx="14" fill="#fde047" stroke="#ca8a04" stroke-width="2" />
+    <text x="345" y="284" text-anchor="middle" font-size="12" font-weight="800" fill="#854d0e">Pancreas</text>
+
+    <line x1="215" y1="278" x2="215" y2="306" stroke="#c2410c" stroke-width="4" />
+
+    <!-- Small Intestine -->
+    <rect x="92" y="306" width="246" height="54" rx="18" fill="#fdba74" stroke="#c2410c" stroke-width="2.5" />
+    <text x="215" y="330" text-anchor="middle" font-size="14.5" font-weight="800" fill="#7c2d12">4. Small Intestine (Villi)</text>
+    <text x="215" y="349" text-anchor="middle" font-size="11.5" fill="#9a3412">Main Nutrient Absorption Site</text>
+    <line x1="215" y1="360" x2="215" y2="384" stroke="#c2410c" stroke-width="4" />
+
+    <!-- Large Intestine -->
+    <rect x="92" y="384" width="246" height="44" rx="14" fill="#d6d3d1" stroke="#57534e" stroke-width="2.5" />
+    <text x="215" y="411" text-anchor="middle" font-size="14" font-weight="800" fill="#292524">5. Large Intestine &amp; Rectum</text>
+    <text x="215" y="454" text-anchor="middle" font-size="12" font-weight="600" fill="#78716c">Water Absorption &amp; Waste Elimination</text>
+  </g>
+
+  <!-- Right Column: 5 Stages & Skin Health -->
+  <g transform="translate(504, 118)" font-family="Inter, Arial, sans-serif">
+    <rect width="416" height="256" rx="20" fill="#ffffff" stroke="#fed7aa" stroke-width="2" />
+    <text x="22" y="34" font-size="18" font-weight="800" fill="#9a3412">5 Stages of Digestion</text>
+    <g font-size="13.5" fill="#334155">
+      <text x="22" y="68"><tspan font-weight="800" fill="#c2410c">1. Ingestion:</tspan> Taking food into the mouth</text>
+      <text x="22" y="102"><tspan font-weight="800" fill="#c2410c">2. Digestion:</tspan> Mechanical (chewing) + Chemical (enzymes)</text>
+      <text x="22" y="136"><tspan font-weight="800" fill="#c2410c">3. Absorption:</tspan> Nutrients pass via villi into bloodstream</text>
+      <text x="22" y="170"><tspan font-weight="800" fill="#c2410c">4. Assimilation:</tspan> Cells use nutrients for energy &amp; repair</text>
+      <text x="22" y="204"><tspan font-weight="800" fill="#c2410c">5. Egestion:</tspan> Removing undigested waste via rectum</text>
+    </g>
+
+    <rect y="276" width="416" height="200" rx="20" fill="#fdf2f8" stroke="#f9a8d4" stroke-width="2" />
+    <text x="22" y="310" font-size="18" font-weight="800" fill="#831843">Gut-Skin Connection (Beauty Therapy)</text>
+    <g font-size="13.5" fill="#334155">
+      <text x="22" y="342">• Protein → Builds Skin Collagen &amp; Hair Keratin</text>
+      <text x="22" y="372">• Vitamins A, C, E &amp; Zinc → Repair skin &amp; fight acne</text>
+      <text x="22" y="402">• Liver detoxifies blood; poor digestion/constipation</text>
+      <text x="34" y="422">often reflects as dullness, breakouts, or sallow skin</text>
+      <text x="22" y="454" font-weight="700" fill="#9d174d">• Hydration &amp; fiber support healthy, glowing skin!</text>
+    </g>
+  </g>
+
+  <rect x="46" y="618" width="874" height="72" rx="14" fill="#9a3412" />
+  <text x="483" y="648" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Key Enzymes: Amylase (Carbs in Mouth) • Pepsin (Proteins in Stomach) • Bile &amp; Lipase (Fats in Small Intestine)</text>
+  <text x="483" y="673" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#ffedd5">Peristalsis = Wave-like smooth muscle contractions that move food down the digestive tract</text>
+</svg>

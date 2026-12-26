@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Chapter 28: High Frequency Machine">
+  <rect width="960" height="720" fill="#ffffff" />
+  <rect x="0" y="0" width="960" height="92" fill="#faf5ff" />
+  <text x="480" y="44" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#581c87">Chapter 28: High Frequency (Tesla Current)</text>
+  <text x="480" y="72" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#7e22ce">Argon vs. Neon Electrodes &amp; Direct vs. Indirect Application (Page 175)</text>
+
+  <!-- Top Row: Argon vs Neon Electrodes -->
+  <g transform="translate(36, 118)" font-family="Inter, Arial, sans-serif">
+    <!-- Argon (Violet) -->
+    <rect width="430" height="176" rx="18" fill="#f5f3ff" stroke="#a855f7" stroke-width="2.5" />
+    <circle cx="70" cy="88" r="44" fill="#7c3aed" opacity="0.2" />
+    <ellipse cx="70" cy="70" rx="28" ry="18" fill="#8b5cf6" stroke="#5b21b6" stroke-width="2.5" />
+    <rect x="64" y="88" width="12" height="52" rx="4" fill="#c4b5fd" stroke="#5b21b6" stroke-width="2" />
+    <text x="134" y="46" font-size="18" font-weight="800" fill="#5b21b6">Argon Gas (Violet / Blue Glow)</text>
+    <text x="134" y="74" font-size="13.5" font-weight="700" fill="#4c1d95">Best for: Oily &amp; Acne-Prone Skin</text>
+    <text x="134" y="102" font-size="13" fill="#334155">• Produces germicidal Ozone (O₃) gas</text>
+    <text x="134" y="126" font-size="13" fill="#334155">• Kills acne bacteria &amp; dries blemishes</text>
+    <text x="134" y="150" font-size="13" fill="#334155">• Reduces post-extraction inflammation</text>
+
+    <!-- Neon (Orange-Red) -->
+    <g transform="translate(458, 0)">
+      <rect width="430" height="176" rx="18" fill="#fff7ed" stroke="#f97316" stroke-width="2.5" />
+      <circle cx="70" cy="88" r="44" fill="#f97316" opacity="0.2" />
+      <ellipse cx="70" cy="70" rx="28" ry="18" fill="#fb923c" stroke="#c2410c" stroke-width="2.5" />
+      <rect x="64" y="88" width="12" height="52" rx="4" fill="#fed7aa" stroke="#c2410c" stroke-width="2" />
+      <text x="134" y="46" font-size="18" font-weight="800" fill="#c2410c">Neon Gas (Orange-Red Glow)</text>
+      <text x="134" y="74" font-size="13.5" font-weight="700" fill="#9a3412">Best for: Aging, Dry &amp; Scalp Care</text>
+      <text x="134" y="102" font-size="13" fill="#334155">• Generates soothing gentle warmth</text>
+      <text x="134" y="126" font-size="13" fill="#334155">• Boosts blood flow &amp; collagen renewal</text>
+      <text x="134" y="150" font-size="13" fill="#334155">• Stimulates hair follicles (Comb electrode)</text>
+    </g>
+  </g>
+
+  <!-- Middle Row: 2 Application Methods -->
+  <g transform="translate(36, 316)" font-family="Inter, Arial, sans-serif">
+    <!-- Direct Method -->
+    <rect width="430" height="176" rx="18" fill="#ffffff" stroke="#d8b4fe" stroke-width="2" />
+    <text x="22" y="34" font-size="17" font-weight="800" fill="#6b21a8">Method 1: Direct High Frequency</text>
+    <text x="22" y="64" font-size="13" fill="#334155">• Therapist holds glass electrode directly on client's skin</text>
+    <text x="22" y="90" font-size="13" fill="#334155">• Dry gauze over skin creates tiny air gap → <tspan font-weight="700" fill="#7e22ce">Sparking (Ozone)</tspan></text>
+    <text x="22" y="116" font-size="13" fill="#334155">• <tspan font-weight="700">Sparking:</tspan> Lift 1–2 mm over pimples for germicidal drying</text>
+    <text x="22" y="144" font-size="12.5" font-weight="700" fill="#be123c">⚠ Place finger on glass tip before touching/lifting off skin!</text>
+
+    <!-- Indirect Method (Viennese Massage) -->
+    <g transform="translate(458, 0)">
+      <rect width="430" height="176" rx="18" fill="#ffffff" stroke="#fdba74" stroke-width="2" />
+      <text x="22" y="34" font-size="17" font-weight="800" fill="#9a3412">Method 2: Indirect (Viennese Massage)</text>
+      <text x="22" y="64" font-size="13" fill="#334155">• Client holds the <tspan font-weight="700">Saturator (Metal) Electrode</tspan> in hand</text>
+      <text x="22" y="90" font-size="13" fill="#334155">• Therapist performs facial massage with cream on skin</text>
+      <text x="22" y="116" font-size="13" fill="#334155">• Current passes smoothly through therapist's hands to face</text>
+      <text x="22" y="144" font-size="12.5" font-weight="700" fill="#047857">✓ Great for dry, mature, sluggish skin • Very relaxing</text>
+    </g>
+  </g>
+
+  <!-- 4 Electrode Shapes Strip -->
+  <g transform="translate(36, 512)" font-family="Inter, Arial, sans-serif">
+    <rect width="888" height="84" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+    <text x="20" y="28" font-size="13.5" font-weight="800" fill="#334155">4 Common Glass Electrode Shapes:</text>
+    <text x="20" y="56" font-size="13" fill="#475569"><tspan font-weight="700" fill="#6b21a8">1. Mushroom:</tspan> Cheeks &amp; forehead   |   <tspan font-weight="700" fill="#6b21a8">2. Spoon:</tspan> Under eyes &amp; jaw   |   <tspan font-weight="700" fill="#6b21a8">3. Point / Sparker:</tspan> Individual pimples   |   <tspan font-weight="700" fill="#6b21a8">4. Comb:</tspan> Scalp &amp; hair</text>
+  </g>
+
+  <rect x="36" y="616" width="888" height="74" rx="14" fill="#581c87" />
+  <text x="480" y="646" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">⚠ Safety Alert: NEVER use Alcohol-based products on skin with High Frequency (Flammable Risk!)</text>
+  <text x="480" y="672" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#e9d5ff">Current Type: High-frequency Alternating Current (Tesla) • No chemical effect, thermal + germicidal only</text>
+</svg>

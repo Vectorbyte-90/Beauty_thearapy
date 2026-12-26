@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Chapter 27: Steamer and Ozone Machine">
+  <rect width="960" height="720" fill="#ffffff" />
+  <rect x="0" y="0" width="960" height="92" fill="#f0f9ff" />
+  <text x="480" y="44" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#0c4a6e">Chapter 27: Steamer and Ozone</text>
+  <text x="480" y="72" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#0369a1">Facial Vapozone Machine, Safe Distance &amp; Timing by Skin Type (Page 172)</text>
+
+  <!-- Left: Facial Steamer Illustration -->
+  <g transform="translate(36, 118)">
+    <rect width="416" height="476" rx="20" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="2" />
+    <text x="208" y="34" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="800" fill="#0c4a6e">Facial Vapozone Structure</text>
+
+    <!-- Stand Pole & Base -->
+    <rect x="116" y="190" width="14" height="240" fill="#64748b" />
+    <line x1="68" y1="430" x2="178" y2="430" stroke="#334155" stroke-width="8" stroke-linecap="round" />
+    <!-- Control Head -->
+    <rect x="76" y="114" width="106" height="76" rx="14" fill="#ffffff" stroke="#0284c7" stroke-width="3" />
+    <rect x="92" y="136" width="32" height="16" rx="4" fill="#ef4444" />
+    <rect x="134" y="136" width="32" height="16" rx="4" fill="#3b82f6" />
+    <text x="108" y="168" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="800" fill="#991b1b">STEAM</text>
+    <text x="150" y="168" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="800" fill="#1d4ed8">OZONE</text>
+
+    <!-- Glass Water Jar + Heating Element -->
+    <rect x="86" y="190" width="84" height="114" rx="16" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5" />
+    <rect x="90" y="232" width="76" height="68" rx="12" fill="#7dd3fc" opacity="0.7" />
+    <path d="M116,192 L116,272 Q128,284 140,272 L140,192" fill="none" stroke="#dc2626" stroke-width="4" />
+    <text x="128" y="324" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">Distilled Water Only</text>
+
+    <!-- Rotating Steam Arm & UV Ozone Bulb -->
+    <path d="M182,134 L318,92 L328,110 L182,154 Z" fill="#cbd5e1" stroke="#475569" stroke-width="2" />
+    <!-- UV Ozone Glow -->
+    <circle cx="322" cy="102" r="10" fill="#818cf8" />
+    <!-- Mist Plume -->
+    <path d="M326,112 L378,242 L264,242 Z" fill="#bae6fd" opacity="0.55" />
+    <text x="322" y="182" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800" fill="#0369a1">Fine Mist + O₃</text>
+    <!-- Distance Arrow -->
+    <line x1="354" y1="116" x2="354" y2="256" stroke="#be123c" stroke-width="2.5" stroke-dasharray="5 3" />
+    <text x="322" y="274" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800" fill="#be123c">15–18 inches</text>
+    <text x="322" y="292" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#475569">(38–45 cm from face)</text>
+
+    <!-- Client Face silhouette -->
+    <ellipse cx="322" cy="346" rx="44" ry="30" fill="#fde2d2" stroke="#9a3412" stroke-width="2" />
+    <rect x="296" y="334" width="20" height="10" rx="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.5" />
+    <rect x="328" y="334" width="20" height="10" rx="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.5" />
+    <text x="322" y="396" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#334155">Damp Cotton Eye Pads</text>
+  </g>
+
+  <!-- Right: Timing Table + Ozone Chemistry -->
+  <g transform="translate(476, 118)" font-family="Inter, Arial, sans-serif">
+    <rect width="448" height="236" rx="20" fill="#ffffff" stroke="#7dd3fc" stroke-width="2" />
+    <text x="22" y="34" font-size="18" font-weight="800" fill="#0c4a6e">Steam Time &amp; Ozone Guide</text>
+    <g font-size="13">
+      <rect x="20" y="52" width="408" height="32" rx="8" fill="#e0f2fe" />
+      <text x="34" y="73" font-weight="800" fill="#0c4a6e">Skin Type</text>
+      <text x="196" y="73" font-weight="800" fill="#0c4a6e">Duration</text>
+      <text x="306" y="73" font-weight="800" fill="#0c4a6e">Ozone (O₃)?</text>
+
+      <text x="34" y="108" font-weight="700" fill="#334155">Oily / Congested</text>
+      <text x="196" y="108" fill="#0369a1">8–10 mins</text>
+      <text x="306" y="108" font-weight="700" fill="#047857">YES (3–5 mins)</text>
+
+      <text x="34" y="140" font-weight="700" fill="#334155">Normal / Combo</text>
+      <text x="196" y="140" fill="#0369a1">6–8 mins</text>
+      <text x="306" y="140" fill="#475569">Optional (2 mins)</text>
+
+      <text x="34" y="172" font-weight="700" fill="#334155">Dry / Mature</text>
+      <text x="196" y="172" fill="#0369a1">4–5 mins</text>
+      <text x="306" y="172" font-weight="700" fill="#b91c1c">NO (too drying)</text>
+
+      <text x="34" y="204" font-weight="700" fill="#334155">Sensitive / Rosacea</text>
+      <text x="196" y="204" fill="#b91c1c">AVOID / Cool</text>
+      <text x="306" y="204" font-weight="700" fill="#b91c1c">NO</text>
+    </g>
+
+    <rect y="256" width="448" height="220" rx="20" fill="#fff1f2" stroke="#fda4af" stroke-width="2" />
+    <text x="22" y="290" font-size="18" font-weight="800" fill="#881337">How Ozone (O₃) &amp; Steam Work</text>
+    <text x="22" y="320" font-size="13.5" fill="#334155">• <tspan font-weight="700">Warm Steam:</tspan> Softens sebum &amp; dead cells → easier extractions</text>
+    <text x="22" y="350" font-size="13.5" fill="#334155">• <tspan font-weight="700">UV Lamp + Steam = Ozone (O₃):</tspan> Antibacterial &amp; oxygenating</text>
+    <text x="22" y="380" font-size="13.5" fill="#334155">• <tspan font-weight="700">Safety:</tspan> NEVER aim nozzle directly at client until mist flows evenly</text>
+    <text x="22" y="410" font-size="13.5" fill="#7f1d1d"><tspan font-weight="800">✗ Contraindications:</tspan> Asthma, Claustrophobia, Rosacea,</text>
+    <text x="34" y="432" font-size="13" fill="#7f1d1d">Broken Capillaries (Telangiectasia), Sunburn, Melasma</text>
+  </g>
+
+  <rect x="36" y="618" width="888" height="72" rx="14" fill="#0c4a6e" />
+  <text x="480" y="648" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">Always fill the jar with DISTILLED WATER (never tap water) to prevent mineral scale &amp; spitting!</text>
+  <text x="480" y="673" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#bae6fd">Never refill a hot glass jar — allow it to cool completely first</text>
+</svg>

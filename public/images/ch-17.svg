@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Chapter 17: Immune System - Three Lines of Defense">
+  <rect width="960" height="720" fill="#ffffff" />
+  <rect x="0" y="0" width="960" height="92" fill="#eff6ff" />
+  <text x="480" y="44" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#1e3a8a">Chapter 17: Immune System</text>
+  <text x="480" y="72" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#1d4ed8">The Body's 3 Lines of Defense Against Pathogens (Page 134)</text>
+
+  <!-- Line 1 -->
+  <g transform="translate(36, 122)">
+    <rect width="276" height="456" rx="20" fill="#fdf2f8" stroke="#f9a8d4" stroke-width="2.5" />
+    <rect width="276" height="58" rx="20" fill="#be185d" />
+    <text x="138" y="28" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="800" fill="#ffffff">1st LINE OF DEFENSE</text>
+    <text x="138" y="48" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" fill="#fbcfe8">Physical &amp; Chemical Barriers</text>
+    <!-- Shield Icon -->
+    <path d="M138,88 L194,110 L186,178 C182,208 158,228 138,238 C118,228 94,208 90,178 L82,110 Z" fill="#f472b6" stroke="#831843" stroke-width="3" />
+    <text x="138" y="168" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff">SKIN</text>
+    <text x="138" y="188" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#fff1f2">Acid Mantle</text>
+    <g font-family="Inter, Arial, sans-serif" font-size="13" fill="#334155">
+      <text x="20" y="282" font-weight="800" fill="#831843">Innate (Non-Specific):</text>
+      <text x="20" y="310">• Intact Skin (Epidermis)</text>
+      <text x="20" y="336">• Acid Mantle (pH 4.5–5.5)</text>
+      <text x="20" y="362">• Sebum &amp; Sweat enzymes</text>
+      <text x="20" y="388">• Mucous membranes &amp; cilia</text>
+      <text x="20" y="414">• Tears &amp; stomach acid</text>
+    </g>
+  </g>
+
+  <!-- Arrow 1->2 -->
+  <polygon points="322,340 340,350 322,360" fill="#64748b" />
+
+  <!-- Line 2 -->
+  <g transform="translate(344, 122)">
+    <rect width="276" height="456" rx="20" fill="#f0fdfa" stroke="#5eead4" stroke-width="2.5" />
+    <rect width="276" height="58" rx="20" fill="#0f766e" />
+    <text x="138" y="28" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="800" fill="#ffffff">2nd LINE OF DEFENSE</text>
+    <text x="138" y="48" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" fill="#ccfbf1">Internal Innate Response</text>
+    <!-- Phagocyte engulfing bacteria -->
+    <circle cx="132" cy="162" r="58" fill="#5eead4" stroke="#0f766e" stroke-width="3" />
+    <circle cx="116" cy="152" r="18" fill="#115e59" />
+    <circle cx="176" cy="176" r="12" fill="#dc2626" />
+    <text x="138" y="242" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f766e">Phagocyte engulfing microbe</text>
+    <g font-family="Inter, Arial, sans-serif" font-size="13" fill="#334155">
+      <text x="20" y="282" font-weight="800" fill="#0f766e">Fast General Attack:</text>
+      <text x="20" y="310">• Phagocytes (Neutrophils,</text>
+      <text x="30" y="328">Macrophages) eat germs</text>
+      <text x="20" y="356">• Inflammatory Response</text>
+      <text x="30" y="374">(Redness, Heat, Swelling)</text>
+      <text x="20" y="402">• Fever slows pathogen growth</text>
+      <text x="20" y="428">• Natural Killer (NK) cells</text>
+    </g>
+  </g>
+
+  <!-- Arrow 2->3 -->
+  <polygon points="628,340 646,350 628,360" fill="#64748b" />
+
+  <!-- Line 3 -->
+  <g transform="translate(652, 122)">
+    <rect width="272" height="456" rx="20" fill="#eff6ff" stroke="#93c5fd" stroke-width="2.5" />
+    <rect width="272" height="58" rx="20" fill="#1d4ed8" />
+    <text x="136" y="28" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="800" fill="#ffffff">3rd LINE OF DEFENSE</text>
+    <text x="136" y="48" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" fill="#dbeafe">Adaptive (Specific) Immunity</text>
+    <!-- Y-shaped Antibodies -->
+    <g stroke="#1d4ed8" stroke-width="6" stroke-linecap="round" fill="none">
+      <path d="M136,216 L136,162 M136,162 L106,126 M136,162 L166,126" />
+      <path d="M74,194 L74,160 M74,160 L56,138 M74,160 L92,138" stroke="#3b82f6" stroke-width="4" />
+      <path d="M198,194 L198,160 M198,160 L180,138 M198,160 L216,138" stroke="#3b82f6" stroke-width="4" />
+    </g>
+    <circle cx="136" cy="116" r="14" fill="#ef4444" />
+    <text x="136" y="242" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1e3a8a">Antibodies locking Antigens</text>
+    <g font-family="Inter, Arial, sans-serif" font-size="13" fill="#334155">
+      <text x="20" y="282" font-weight="800" fill="#1e3a8a">Targeted &amp; Memory:</text>
+      <text x="20" y="310">• B-Lymphocytes produce</text>
+      <text x="30" y="328">specific Antibodies</text>
+      <text x="20" y="356">• T-Lymphocytes destroy</text>
+      <text x="30" y="374">infected body cells</text>
+      <text x="20" y="402">• Memory Cells give long-term</text>
+      <text x="30" y="420">protection (Natural/Vaccine)</text>
+    </g>
+  </g>
+
+  <rect x="36" y="608" width="888" height="82" rx="14" fill="#1e3a8a" />
+  <text x="480" y="638" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Immunity Types: Natural Immunity (Inborn/Infection) vs. Acquired Immunity (Vaccination/Antibodies)</text>
+  <text x="480" y="665" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#bfdbfe">Salon Note: Allergic reactions (e.g., hair dye/wax) happen when the immune system overreacts → Always do a Patch Test!</text>
+</svg>

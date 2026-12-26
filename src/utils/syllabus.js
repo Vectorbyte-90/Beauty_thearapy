@@ -29,7 +29,7 @@ export function groupSyllabusByModule(chapters) {
   return groups;
 }
 
-export function toYouTubeEmbedUrl(rawUrl) {
+export function extractYouTubeId(rawUrl) {
   if (!rawUrl) return '';
   const url = rawUrl.trim();
   if (!url) return '';
@@ -39,30 +39,41 @@ export function toYouTubeEmbedUrl(rawUrl) {
     const host = parsed.hostname.replace(/^www\./, '');
 
     if (host === 'youtube.com' || host === 'm.youtube.com' || host === 'youtube-nocookie.com') {
-      if (parsed.pathname.startsWith('/embed/')) {
-        return url;
-      }
+      const embedMatch = parsed.pathname.match(/^\/embed\/([^/?#]+)/);
+      if (embedMatch) return embedMatch[1];
       const videoId = parsed.searchParams.get('v');
-      if (videoId) {
-        return `https://www.youtube.com/embed/${videoId}?rel=0`;
-      }
+      if (videoId) return videoId;
       const shortsMatch = parsed.pathname.match(/^\/shorts\/([^/?#]+)/);
-      if (shortsMatch) {
-        return `https://www.youtube.com/embed/${shortsMatch[1]}?rel=0`;
-      }
+      if (shortsMatch) return shortsMatch[1];
     }
 
     if (host === 'youtu.be') {
       const videoId = parsed.pathname.replace(/^\//, '').split('/')[0];
-      if (videoId) {
-        return `https://www.youtube.com/embed/${videoId}?rel=0`;
-      }
+      if (videoId) return videoId;
     }
   } catch {
-    return url;
+    return '';
   }
 
-  return url;
+  return '';
+}
+
+export function toYouTubeEmbedUrl(rawUrl) {
+  if (!rawUrl) return '';
+  const id = extractYouTubeId(rawUrl);
+  if (id) {
+    return `https://www.youtube.com/embed/${id}?rel=0`;
+  }
+  return rawUrl.trim();
+}
+
+export function toYouTubeWatchUrl(rawUrl) {
+  if (!rawUrl) return '';
+  const id = extractYouTubeId(rawUrl);
+  if (id) {
+    return `https://www.youtube.com/watch?v=${id}`;
+  }
+  return rawUrl.trim();
 }
 
 export function buildGoogleImagesUrl(title) {

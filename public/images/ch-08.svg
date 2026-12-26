@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Chapter 8: Four Primary Types of Human Body Tissues">
+  <rect width="960" height="720" fill="#ffffff" />
+  <rect x="0" y="0" width="960" height="92" fill="#fff1f2" />
+  <text x="480" y="44" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#831843">Chapter 8: Tissues of the Human Body</text>
+  <text x="480" y="72" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#9d174d">The 4 Primary Histology Tissue Types (Page 36)</text>
+
+  <!-- Panel 1: Epithelial -->
+  <g transform="translate(36, 118)">
+    <rect width="428" height="272" rx="18" fill="#fdf2f8" stroke="#fbcfe8" stroke-width="2" />
+    <text x="22" y="34" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="800" fill="#831843">1. Epithelial Tissue</text>
+    <text x="22" y="55" font-family="Inter, Arial, sans-serif" font-size="13" fill="#64748b">Protective covering of skin, glands &amp; body cavities</text>
+    <!-- Basement membrane + tightly packed columnar cells -->
+    <rect x="34" y="178" width="360" height="14" rx="4" fill="#9d174d" opacity="0.25" />
+    <g fill="#f9a8d4" stroke="#be185d" stroke-width="2">
+      <rect x="40" y="84" width="54" height="94" rx="6" />
+      <rect x="98" y="84" width="54" height="94" rx="6" />
+      <rect x="156" y="84" width="54" height="94" rx="6" />
+      <rect x="214" y="84" width="54" height="94" rx="6" />
+      <rect x="272" y="84" width="54" height="94" rx="6" />
+      <rect x="330" y="84" width="54" height="94" rx="6" />
+    </g>
+    <g fill="#831843">
+      <ellipse cx="67" cy="142" rx="11" ry="15" /><ellipse cx="125" cy="142" rx="11" ry="15" />
+      <ellipse cx="183" cy="142" rx="11" ry="15" /><ellipse cx="241" cy="142" rx="11" ry="15" />
+      <ellipse cx="299" cy="142" rx="11" ry="15" /><ellipse cx="357" cy="142" rx="11" ry="15" />
+    </g>
+    <text x="22" y="218" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">Key Examples:</text>
+    <text x="22" y="238" font-family="Inter, Arial, sans-serif" font-size="12.5" fill="#475569">• Epidermis of skin, mucous membranes, sebaceous &amp; sweat glands</text>
+    <text x="22" y="256" font-family="Inter, Arial, sans-serif" font-size="12.5" fill="#475569">• Tightly packed cells with minimal extracellular matrix</text>
+  </g>
+
+  <!-- Panel 2: Connective -->
+  <g transform="translate(496, 118)">
+    <rect width="428" height="272" rx="18" fill="#f0fdfa" stroke="#99f6e4" stroke-width="2" />
+    <text x="22" y="34" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="800" fill="#115e59">2. Connective Tissue</text>
+    <text x="22" y="55" font-family="Inter, Arial, sans-serif" font-size="13" fill="#64748b">Supports, binds, cushions &amp; nourishes organs</text>
+    <rect x="34" y="76" width="360" height="114" rx="12" fill="#ccfbf1" opacity="0.5" />
+    <!-- Collagen bundles -->
+    <path d="M44,108 Q160,84 260,118 T384,102" fill="none" stroke="#0d9488" stroke-width="9" opacity="0.45" stroke-linecap="round" />
+    <path d="M44,162 Q140,180 250,145 T384,166" fill="none" stroke="#0d9488" stroke-width="8" opacity="0.45" stroke-linecap="round" />
+    <!-- Elastin thin fibers -->
+    <path d="M52,140 C130,90 220,185 370,118" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 3" />
+    <!-- Fibroblast & Adipose cells -->
+    <ellipse cx="115" cy="128" rx="22" ry="10" fill="#0f766e" /><circle cx="115" cy="128" r="5" fill="#ffffff" />
+    <ellipse cx="268" cy="136" rx="22" ry="10" fill="#0f766e" /><circle cx="268" cy="136" r="5" fill="#ffffff" />
+    <circle cx="192" cy="112" r="18" fill="#fef08a" stroke="#ca8a04" stroke-width="2" />
+    <circle cx="336" cy="144" r="16" fill="#fef08a" stroke="#ca8a04" stroke-width="2" />
+    <text x="22" y="218" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">Key Examples:</text>
+    <text x="22" y="238" font-family="Inter, Arial, sans-serif" font-size="12.5" fill="#475569">• Dermis (Collagen &amp; Elastin), Adipose (Fat), Blood, Bone, Cartilage</text>
+    <text x="22" y="256" font-family="Inter, Arial, sans-serif" font-size="12.5" fill="#475569">• Rich extracellular matrix gives strength &amp; elasticity to skin</text>
+  </g>
+
+  <!-- Panel 3: Muscular -->
+  <g transform="translate(36, 416)">
+    <rect width="428" height="272" rx="18" fill="#fff7ed" stroke="#fed7aa" stroke-width="2" />
+    <text x="22" y="34" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="800" fill="#9a3412">3. Muscular Tissue</text>
+    <text x="22" y="55" font-family="Inter, Arial, sans-serif" font-size="13" fill="#64748b">Contracts to produce movement &amp; facial expression</text>
+    <!-- Striated muscle fibers -->
+    <g transform="translate(38, 82)">
+      <rect x="0" y="0" width="352" height="28" rx="14" fill="#fb923c" stroke="#c2410c" stroke-width="2" />
+      <rect x="0" y="38" width="352" height="28" rx="14" fill="#fdba74" stroke="#c2410c" stroke-width="2" />
+      <rect x="0" y="76" width="352" height="28" rx="14" fill="#fb923c" stroke="#c2410c" stroke-width="2" />
+      <g stroke="#9a3412" stroke-width="2" opacity="0.55">
+        <line x1="36" y1="2" x2="36" y2="26" /><line x1="72" y1="2" x2="72" y2="26" /><line x1="108" y1="2" x2="108" y2="26" />
+        <line x1="144" y1="2" x2="144" y2="26" /><line x1="180" y1="2" x2="180" y2="26" /><line x1="216" y1="2" x2="216" y2="26" />
+        <line x1="252" y1="2" x2="252" y2="26" /><line x1="288" y1="2" x2="288" y2="26" /><line x1="324" y1="2" x2="324" y2="26" />
+        <line x1="50" y1="40" x2="50" y2="64" /><line x1="95" y1="40" x2="95" y2="64" /><line x1="140" y1="40" x2="140" y2="64" />
+        <line x1="185" y1="40" x2="185" y2="64" /><line x1="230" y1="40" x2="230" y2="64" /><line x1="275" y1="40" x2="275" y2="64" />
+        <line x1="320" y1="40" x2="320" y2="64" />
+        <line x1="36" y1="78" x2="36" y2="102" /><line x1="90" y1="78" x2="90" y2="102" /><line x1="144" y1="78" x2="144" y2="102" />
+        <line x1="198" y1="78" x2="198" y2="102" /><line x1="252" y1="78" x2="252" y2="102" /><line x1="306" y1="78" x2="306" y2="102" />
+      </g>
+      <ellipse cx="86" cy="14" rx="12" ry="5" fill="#7c2d12" />
+      <ellipse cx="236" cy="52" rx="12" ry="5" fill="#7c2d12" />
+      <ellipse cx="145" cy="90" rx="12" ry="5" fill="#7c2d12" />
+    </g>
+    <text x="22" y="218" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">3 Sub-Types:</text>
+    <text x="22" y="238" font-family="Inter, Arial, sans-serif" font-size="12.5" fill="#475569">• Skeletal (Voluntary / Striated) — Facial &amp; body muscles</text>
+    <text x="22" y="256" font-family="Inter, Arial, sans-serif" font-size="12.5" fill="#475569">• Smooth (Involuntary — organs/vessels) &amp; Cardiac (Heart wall)</text>
+  </g>
+
+  <!-- Panel 4: Nervous -->
+  <g transform="translate(496, 416)">
+    <rect width="428" height="272" rx="18" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2" />
+    <text x="22" y="34" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="800" fill="#3730a3">4. Nervous Tissue</text>
+    <text x="22" y="55" font-family="Inter, Arial, sans-serif" font-size="13" fill="#64748b">Receives stimuli &amp; transmits electrical impulses</text>
+    <!-- Neuron diagram -->
+    <g transform="translate(44, 84)">
+      <!-- Dendrites -->
+      <path d="M52,52 L22,22 M52,52 L14,48 M52,52 L20,80 M52,52 L48,14 M52,52 L44,90" stroke="#4f46e5" stroke-width="3.5" stroke-linecap="round" />
+      <!-- Cell body (Soma) -->
+      <polygon points="52,28 76,40 78,64 54,76 34,62 34,40" fill="#818cf8" stroke="#3730a3" stroke-width="2.5" />
+      <circle cx="55" cy="52" r="10" fill="#312e81" />
+      <!-- Axon + Myelin Sheath -->
+      <line x1="78" y1="52" x2="290" y2="52" stroke="#4f46e5" stroke-width="4" />
+      <rect x="96" y="42" width="38" height="20" rx="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="2" />
+      <rect x="146" y="42" width="38" height="20" rx="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="2" />
+      <rect x="196" y="42" width="38" height="20" rx="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="2" />
+      <rect x="246" y="42" width="38" height="20" rx="9" fill="#c7d2fe" stroke="#4338ca" stroke-width="2" />
+      <!-- Axon terminals -->
+      <path d="M290,52 L326,28 M290,52 L334,52 M290,52 L326,76" stroke="#4f46e5" stroke-width="3.5" stroke-linecap="round" />
+      <circle cx="328" cy="28" r="5" fill="#4338ca" /><circle cx="336" cy="52" r="5" fill="#4338ca" /><circle cx="328" cy="76" r="5" fill="#4338ca" />
+      <text x="20" y="108" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#3730a3">Dendrites &amp; Soma</text>
+      <text x="155" y="108" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#3730a3">Axon + Myelin</text>
+      <text x="275" y="108" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#3730a3">Terminals</text>
+    </g>
+    <text x="22" y="218" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">Salon Relevance:</text>
+    <text x="22" y="238" font-family="Inter, Arial, sans-serif" font-size="12.5" fill="#475569">• Controls touch, temperature &amp; pain receptors during facials</text>
+    <text x="22" y="256" font-family="Inter, Arial, sans-serif" font-size="12.5" fill="#475569">• Composed of Neurons (nerve cells) &amp; Neuroglia (support cells)</text>
+  </g>
+</svg>

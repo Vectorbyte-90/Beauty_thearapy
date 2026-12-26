@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Chapter 30: Vacuum Suction Machine">
+  <rect width="960" height="720" fill="#ffffff" />
+  <rect x="0" y="0" width="960" height="92" fill="#ecfdf5" />
+  <text x="480" y="44" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#065f46">Chapter 30: Vacuum Suction</text>
+  <text x="480" y="72" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#047857">Glass Ventouse Shapes, Negative Pressure &amp; Lymphatic Gliding (Page 189)</text>
+
+  <!-- Left: 3 Glass Ventouse Cups & Release Hole Diagram -->
+  <g transform="translate(36, 118)" font-family="Inter, Arial, sans-serif">
+    <rect width="430" height="474" rx="20" fill="#f0fdf4" stroke="#86efac" stroke-width="2" />
+    <text x="215" y="34" text-anchor="middle" font-size="17" font-weight="800" fill="#065f46">Glass Ventouse Attachments</text>
+
+    <!-- Cup 1: Large Round -->
+    <g transform="translate(34, 62)">
+      <ellipse cx="46" cy="40" rx="34" ry="26" fill="#d1fae5" stroke="#059669" stroke-width="3" />
+      <rect x="38" y="66" width="16" height="44" rx="4" fill="#a7f3d0" stroke="#059669" stroke-width="2.5" />
+      <circle cx="46" cy="86" r="4" fill="#be123c" />
+      <text x="106" y="44" font-size="15" font-weight="800" fill="#065f46">1. Large Round Ventouse</text>
+      <text x="106" y="66" font-size="12.5" fill="#475569">Cheeks, forehead, neck &amp; jawline</text>
+      <text x="106" y="84" font-size="12" font-weight="700" fill="#047857">Lymphatic drainage &amp; lifting</text>
+    </g>
+
+    <!-- Cup 2: Flat / Oval -->
+    <g transform="translate(34, 190)">
+      <path d="M18,24 L74,24 L62,56 L30,56 Z" fill="#d1fae5" stroke="#059669" stroke-width="3" />
+      <rect x="38" y="56" width="16" height="44" rx="4" fill="#a7f3d0" stroke="#059669" stroke-width="2.5" />
+      <circle cx="46" cy="76" r="4" fill="#be123c" />
+      <text x="106" y="40" font-size="15" font-weight="800" fill="#065f46">2. Flat / Narrow Ventouse</text>
+      <text x="106" y="62" font-size="12.5" fill="#475569">Fine lines, expression wrinkles,</text>
+      <text x="106" y="80" font-size="12" font-weight="700" fill="#047857">around mouth &amp; forehead</text>
+    </g>
+
+    <!-- Cup 3: Bulb / Comedone -->
+    <g transform="translate(34, 314)">
+      <path d="M40,14 L52,14 L60,52 L32,52 Z" fill="#d1fae5" stroke="#059669" stroke-width="3" />
+      <rect x="38" y="52" width="16" height="44" rx="4" fill="#a7f3d0" stroke="#059669" stroke-width="2.5" />
+      <circle cx="46" cy="72" r="4" fill="#be123c" />
+      <text x="106" y="40" font-size="15" font-weight="800" fill="#065f46">3. Small Tip / Comedone Cup</text>
+      <text x="106" y="62" font-size="12.5" fill="#475569">Sides of nose &amp; chin creases</text>
+      <text x="106" y="80" font-size="12" font-weight="700" fill="#047857">Gentle extraction of softened sebum</text>
+    </g>
+
+    <rect x="22" y="424" width="386" height="36" rx="10" fill="#ffe4e6" />
+    <text x="215" y="447" text-anchor="middle" font-size="12.5" font-weight="800" fill="#9f1239">Red Dot = Thumb Release Hole (Lift thumb to release suction!)</text>
+  </g>
+
+  <!-- Right: Technique & Safety -->
+  <g transform="translate(494, 118)" font-family="Inter, Arial, sans-serif">
+    <rect width="430" height="236" rx="20" fill="#ffffff" stroke="#86efac" stroke-width="2" />
+    <text x="22" y="34" font-size="18" font-weight="800" fill="#065f46">Safe Working Technique</text>
+    <g font-size="13.5" fill="#334155">
+      <text x="22" y="66">1. Always steam skin first &amp; apply lightweight slip oil/cream</text>
+      <text x="22" y="96">2. Insert clean cotton filter inside tubing to protect motor</text>
+      <text x="22" y="126">3. Test suction gently on your own forearm first (Low setting)</text>
+      <text x="22" y="156">4. Glide smoothly along <tspan font-weight="700" fill="#047857">Lymphatic Pathways</tspan> toward nodes</text>
+      <text x="22" y="186">5. <tspan font-weight="800" fill="#b91c1c">Release thumb hole</tspan> BEFORE lifting glass cup off skin!</text>
+      <text x="22" y="216">6. Never pull cup straight up (causes bruising / hickeys!)</text>
+    </g>
+
+    <rect y="256" width="430" height="218" rx="20" fill="#fff1f2" stroke="#fda4af" stroke-width="2" />
+    <text x="22" y="290" font-size="18" font-weight="800" fill="#881337">Benefits &amp; Contraindications</text>
+    <text x="22" y="322" font-size="13.5" font-weight="700" fill="#047857">✓ Benefits:</text>
+    <text x="22" y="344" font-size="13" fill="#334155">Reduces puffiness • Stimulates lymph &amp; blood • Loosens blackheads</text>
+    <text x="22" y="380" font-size="13.5" font-weight="700" fill="#b91c1c">✗ Strict Contraindications:</text>
+    <text x="22" y="402" font-size="13" fill="#7f1d1d">• Broken capillaries (Couperose / Telangiectasia) &amp; Rosacea</text>
+    <text x="22" y="424" font-size="13" fill="#7f1d1d">• Loose, very mature/thin skin or clients on blood thinners</text>
+    <text x="22" y="446" font-size="13" fill="#7f1d1d">• Active inflamed acne, bruises, or open lesions</text>
+  </g>
+
+  <rect x="36" y="618" width="888" height="72" rx="14" fill="#065f46" />
+  <text x="480" y="648" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">Golden Rule: Keep the cup moving constantly &amp; release the thumb hole at the end of every stroke!</text>
+  <text x="480" y="673" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#a7f3d0">Sanitize glass ventouse tubes thoroughly in hot soapy water + disinfectant after every client</text>
+</svg>

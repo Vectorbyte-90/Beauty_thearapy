@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Chapter 21: Reproductive System">
+  <rect width="960" height="720" fill="#ffffff" />
+  <rect x="0" y="0" width="960" height="92" fill="#fdf2f8" />
+  <text x="480" y="44" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#831843">Chapter 21: Reproductive System</text>
+  <text x="480" y="72" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#9d174d">Anatomy Overview, Sex Hormones &amp; Effects on Skin &amp; Hair (Page 146)</text>
+
+  <!-- Left Card: Female Reproductive System -->
+  <g transform="translate(36, 118)" font-family="Inter, Arial, sans-serif">
+    <rect width="430" height="330" rx="20" fill="#fff1f2" stroke="#fda4af" stroke-width="2" />
+    <text x="215" y="34" text-anchor="middle" font-size="18" font-weight="800" fill="#9d174d">Female Reproductive System</text>
+    <!-- Clean schematic of Uterus, Fallopian tubes, Ovaries -->
+    <g transform="translate(80, 56)">
+      <!-- Fallopian tubes -->
+      <path d="M98,42 Q42,20 26,64" fill="none" stroke="#db2777" stroke-width="10" stroke-linecap="round" />
+      <path d="M172,42 Q228,20 244,64" fill="none" stroke="#db2777" stroke-width="10" stroke-linecap="round" />
+      <!-- Ovaries -->
+      <ellipse cx="32" cy="88" rx="22" ry="14" fill="#f472b6" stroke="#831843" stroke-width="2.5" />
+      <ellipse cx="238" cy="88" rx="22" ry="14" fill="#f472b6" stroke="#831843" stroke-width="2.5" />
+      <!-- Uterus -->
+      <path d="M94,36 C112,20 158,20 176,36 L158,128 C148,144 122,144 112,128 Z" fill="#f9a8d4" stroke="#9d174d" stroke-width="3" />
+      <!-- Cervix & Vagina -->
+      <rect x="120" y="138" width="30" height="62" rx="10" fill="#fbcfe8" stroke="#9d174d" stroke-width="2.5" />
+      <text x="135" y="84" text-anchor="middle" font-size="13" font-weight="800" fill="#831843">Uterus</text>
+      <text x="32" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#831843">Ovary</text>
+      <text x="238" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#831843">Ovary</text>
+      <text x="135" y="16" text-anchor="middle" font-size="12" font-weight="700" fill="#9d174d">Fallopian Tubes</text>
+      <text x="135" y="218" text-anchor="middle" font-size="12" font-weight="700" fill="#831843">Cervix &amp; Vagina</text>
+    </g>
+    <text x="22" y="308" font-size="12.5" font-weight="700" fill="#831843">Key Hormones: Estrogen &amp; Progesterone (produced by Ovaries)</text>
+  </g>
+
+  <!-- Right Card: Male System & Hormonal Influence -->
+  <g transform="translate(494, 118)" font-family="Inter, Arial, sans-serif">
+    <rect width="430" height="156" rx="20" fill="#eff6ff" stroke="#93c5fd" stroke-width="2" />
+    <text x="22" y="34" font-size="18" font-weight="800" fill="#1e3a8a">Male Reproductive System</text>
+    <text x="22" y="64" font-size="13.5" fill="#334155">• <tspan font-weight="700">Testes:</tspan> Produce Sperm &amp; Testosterone hormone</text>
+    <text x="22" y="92" font-size="13.5" fill="#334155">• <tspan font-weight="700">Epididymis &amp; Vas Deferens:</tspan> Store &amp; transport sperm</text>
+    <text x="22" y="120" font-size="13.5" fill="#334155">• <tspan font-weight="700">Prostate &amp; Seminal Vesicles:</tspan> Produce seminal fluid</text>
+
+    <rect y="174" width="430" height="156" rx="20" fill="#fefce8" stroke="#fde047" stroke-width="2" />
+    <text x="22" y="206" font-size="18" font-weight="800" fill="#854d0e">Hormonal Effects on Skin &amp; Hair</text>
+    <text x="22" y="236" font-size="13" fill="#334155">• <tspan font-weight="700" fill="#9d174d">Estrogen:</tspan> Boosts collagen, hydration &amp; skin elasticity</text>
+    <text x="22" y="264" font-size="13" fill="#334155">• <tspan font-weight="700" fill="#1d4ed8">Androgens (Testosterone):</tspan> Stimulate sebum &amp; body hair</text>
+    <text x="22" y="292" font-size="13" fill="#334155">• <tspan font-weight="700" fill="#a16207">Menopause:</tspan> Estrogen drop → drier, thinner skin</text>
+  </g>
+
+  <!-- Bottom Lifecycle & Salon Contraindications Strip -->
+  <g transform="translate(36, 470)" font-family="Inter, Arial, sans-serif">
+    <rect width="888" height="124" rx="18" fill="#ffffff" stroke="#fbcfe8" stroke-width="2" />
+    <text x="24" y="34" font-size="17" font-weight="800" fill="#831843">Life Stages &amp; Salon Safety Precautions</text>
+    <g font-size="13.5" fill="#334155">
+      <text x="24" y="64"><tspan font-weight="700" fill="#be185d">• Puberty / Menstrual Cycle:</tspan> Higher sebum production → acne flare-ups &amp; higher skin sensitivity during waxing</text>
+      <text x="24" y="92"><tspan font-weight="700" fill="#be185d">• Pregnancy:</tspan> Melasma ("mask of pregnancy" / chloasma) common — <tspan font-weight="800" fill="#b91c1c">AVOID Electrotherapy (Galvanic, High Frequency, Faradic)!</tspan></text>
+    </g>
+  </g>
+
+  <rect x="36" y="618" width="888" height="72" rx="14" fill="#831843" />
+  <text x="480" y="648" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">Exam Alert: Pregnancy is a Strict Contraindication for ALL Electrical Facial Machines!</text>
+  <text x="480" y="673" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#fbcfe8">Always ask about pregnancy &amp; hormonal medications during Client Consultation</text>
+</svg>

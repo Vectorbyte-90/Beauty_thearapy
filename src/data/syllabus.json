@@ -4,309 +4,309 @@
     "module": "Module 1: Professional Foundation & Salon Science",
     "title": "Professional Ethics",
     "pageNo": 1,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-01.jpg",
+    "imageCaption": "Professional salon ethics: Punctuality, Client Confidentiality, Hygiene & Grooming, and Respectful Communication",
+    "videoUrl": "https://www.youtube.com/embed/Xki2fRA0bY8",
+    "videoTitle": "What is the difference between Ethics, Morality and the Law?"
   },
   {
     "id": 2,
     "module": "Module 1: Professional Foundation & Salon Science",
     "title": "Commercial Studies / Business Studies",
     "pageNo": 4,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-02.jpg",
+    "imageCaption": "Salon business operations: Reception & Booking, Inventory Display, Pricing & Accounting, and Client Retention",
+    "videoUrl": "https://www.youtube.com/embed/8bu1Ltpeiu4",
+    "videoTitle": "The Core of a Business - Key Activities & Resources (Crash Course)"
   },
   {
     "id": 3,
     "module": "Module 1: Professional Foundation & Salon Science",
     "title": "Microbiology",
     "pageNo": 9,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-03.jpg",
+    "imageCaption": "Microscopic pathogens in cosmetology: Bacteria (Cocci, Bacilli, Spirilla), Viruses, Fungi, and Parasites",
+    "videoUrl": "https://www.youtube.com/embed/40cyYqqQmJ4",
+    "videoTitle": "Pathogens and Immunology: Crash Course Outbreak Science #2"
   },
   {
     "id": 4,
     "module": "Module 1: Professional Foundation & Salon Science",
     "title": "Hygiene, Sterilization and Sanitization",
     "pageNo": 15,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-04.jpg",
+    "imageCaption": "3-Level Infection Control Pyramid: Cleaning/Sanitization, Disinfection (Barbicide), and Sterilization (Autoclave & UV)",
+    "videoUrl": "https://www.youtube.com/embed/DhqRy8GCHak",
+    "videoTitle": "Autoclave Sterilization Machine Demonstration"
   },
   {
     "id": 5,
     "module": "Module 1: Professional Foundation & Salon Science",
     "title": "Cosmetic Chemistry and Cosmetic Science",
     "pageNo": 18,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-05.jpg",
+    "imageCaption": "pH Scale (0–14) showing the Skin Acid Mantle (pH 4.5–5.5) and Oil-in-Water (O/W) vs. Water-in-Oil (W/O) Emulsions",
+    "videoUrl": "https://www.youtube.com/embed/OfoZ6B40NSQ",
+    "videoTitle": "Everything to Know About pH for Cosmetics & Skincare"
   },
   {
     "id": 6,
     "module": "Module 2: Anatomy & Physiology (Cells & Structure)",
     "title": "Introduction to A & P",
     "pageNo": 23,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-06.jpg",
+    "imageCaption": "Levels of Structural Organization (Cell → Tissue → Organ → System → Body) & Anatomical Directional Terms",
+    "videoUrl": "https://www.youtube.com/embed/uBGl2BujkPQ",
+    "videoTitle": "Introduction to Anatomy & Physiology: Crash Course A&P #1"
   },
   {
     "id": 7,
     "module": "Module 2: Anatomy & Physiology (Cells & Structure)",
     "title": "Cytology",
     "pageNo": 30,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-07.jpg",
+    "imageCaption": "Labeled cutaway of a human cell: Nucleus, Cytoplasm, Cell Membrane, Mitochondria, Ribosomes & Golgi Apparatus",
+    "videoUrl": "https://www.youtube.com/embed/URUJD5NEXC8",
+    "videoTitle": "Biology: Cell Structure (Nucleus Medical Media)"
   },
   {
     "id": 8,
     "module": "Module 2: Anatomy & Physiology (Cells & Structure)",
     "title": "Tissues",
     "pageNo": 36,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-08.svg",
+    "imageCaption": "The 4 Primary Body Tissues: Epithelial, Connective, Muscular, and Nervous Tissue histology overview",
+    "videoUrl": "https://www.youtube.com/embed/i5tR3csCWYo",
+    "videoTitle": "Tissues, Part 1: Crash Course Anatomy & Physiology #2"
   },
   {
     "id": 9,
     "module": "Module 2: Anatomy & Physiology (Cells & Structure)",
     "title": "Skeletal System",
     "pageNo": 55,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-09.svg",
+    "imageCaption": "Bones of the Skull & Face (Frontal, Parietal, Temporal, Nasal, Zygomatic, Maxilla, Mandible) & Cervical Spine",
+    "videoUrl": "https://www.youtube.com/embed/rDGqkMHPDqE",
+    "videoTitle": "The Skeletal System: Crash Course Anatomy & Physiology #19"
   },
   {
     "id": 10,
     "module": "Module 2: Anatomy & Physiology (Cells & Structure)",
     "title": "Muscular System",
     "pageNo": 72,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-10.svg",
+    "imageCaption": "Key Facial & Neck Muscles (Frontalis, Orbicularis Oculi/Oris, Zygomaticus, Masseter, Sternocleidomastoid)",
+    "videoUrl": "https://www.youtube.com/embed/Ktv-CaOt6UQ",
+    "videoTitle": "Muscles, Part 1 - Muscle Cells: Crash Course A&P #21"
   },
   {
     "id": 11,
     "module": "Module 3: Dermatology & Skin Science",
     "title": "Integumentary System",
     "pageNo": 83,
-    "imageUrl": "/images/skin-layers.svg",
-    "imageCaption": "Cross-section diagram: Epidermis, Dermis, and Hypodermis (Subcutaneous) layers",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-11.jpg",
+    "imageCaption": "Cross-section of Human Skin: Epidermis, Dermis, Hypodermis, Hair Follicle, Sebaceous & Sweat Glands, Vessels & Nerves",
+    "videoUrl": "https://www.youtube.com/embed/Orumw-PyNjw",
+    "videoTitle": "The Integumentary System, Part 1 - Skin Deep: Crash Course A&P #6"
   },
   {
     "id": 12,
     "module": "Module 3: Dermatology & Skin Science",
     "title": "Skin Types and Conditions",
     "pageNo": 97,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-12.jpg",
+    "imageCaption": "5-Panel Esthetician Skin Analysis Guide: Normal, Oily, Dry, Combination (T-Zone), and Sensitive Skin",
+    "videoUrl": "https://www.youtube.com/embed/4cIh6emAdCg",
+    "videoTitle": "2 Simple Ways to Find Your Skin Type: Oily, Dry, Combination, Sensitive, Normal"
   },
   {
     "id": 13,
     "module": "Module 3: Dermatology & Skin Science",
     "title": "Skin Disease and Disorder",
     "pageNo": 105,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-13.jpg",
+    "imageCaption": "Clinical Reference Chart: Non-Contagious (Acne, Eczema, Psoriasis, Melasma, Rosacea) vs. Contagious (Ringworm)",
+    "videoUrl": "https://www.youtube.com/embed/7pO0JaKZcts",
+    "videoTitle": "Dermatology - Skin Lesion Terminology (Armando Hasudungan)"
   },
   {
     "id": 14,
     "module": "Module 4: Human Body Systems",
     "title": "Nervous System",
     "pageNo": 120,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-14.jpg",
+    "imageCaption": "Central & Peripheral Nervous System, Facial Cranial Nerves (Trigeminal CN V & Facial CN VII), and Neuron Structure",
+    "videoUrl": "https://www.youtube.com/embed/qPix_X-9t7E",
+    "videoTitle": "The Nervous System, Part 1: Crash Course Anatomy & Physiology #8"
   },
   {
     "id": 15,
     "module": "Module 4: Human Body Systems",
     "title": "Circulatory System",
     "pageNo": 126,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-15.svg",
+    "imageCaption": "Pulmonary & Systemic Blood Circulation: 4 Heart Chambers, Arteries (O₂), Veins (CO₂), and Skin Capillaries",
+    "videoUrl": "https://www.youtube.com/embed/_vZ0lefPg_0",
+    "videoTitle": "Circulatory System and Pathway of Blood Through the Heart (Amoeba Sisters)"
   },
   {
     "id": 16,
     "module": "Module 4: Human Body Systems",
     "title": "Lymphatic System",
     "pageNo": 130,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-16.svg",
+    "imageCaption": "Facial & Cervical Lymph Nodes, Drainage Pathways, Spleen/Thymus & Salon Lymphatic Drainage Guide",
+    "videoUrl": "https://www.youtube.com/embed/I7orwMgTQ5I",
+    "videoTitle": "Lymphatic System: Crash Course Anatomy & Physiology #44"
   },
   {
     "id": 17,
     "module": "Module 4: Human Body Systems",
     "title": "Immune System",
     "pageNo": 134,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-17.svg",
+    "imageCaption": "The Body's 3 Lines of Defense: Skin/Acid Mantle, Phagocytes & Inflammation, and Antibodies/Lymphocytes",
+    "videoUrl": "https://www.youtube.com/embed/fSEFXl2XQpc",
+    "videoTitle": "Immune System Explained (Amoeba Sisters)"
   },
   {
     "id": 18,
     "module": "Module 4: Human Body Systems",
     "title": "Respiratory System",
     "pageNo": 138,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-18.svg",
+    "imageCaption": "Airway Pathway (Nose → Trachea → Bronchi → Alveoli), Lungs, Diaphragm & O₂/CO₂ Gas Exchange",
+    "videoUrl": "https://www.youtube.com/embed/bHZsvBdUC2I",
+    "videoTitle": "Respiratory System, Part 1: Crash Course Anatomy & Physiology #31"
   },
   {
     "id": 19,
     "module": "Module 4: Human Body Systems",
     "title": "Digestive System",
     "pageNo": 141,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-19.svg",
+    "imageCaption": "Alimentary Canal Pathway, 5 Stages of Digestion, Liver/Pancreas & the Gut-Skin Nutrition Connection",
+    "videoUrl": "https://www.youtube.com/embed/1UvuBYUbFk0",
+    "videoTitle": "Digestive System Overview (Amoeba Sisters)"
   },
   {
     "id": 20,
     "module": "Module 4: Human Body Systems",
     "title": "Urinary System",
     "pageNo": 144,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-20.svg",
+    "imageCaption": "Kidneys, Ureters, Urinary Bladder, Urethra & 3-Step Nephron Filtration (Filtration, Reabsorption, Excretion)",
+    "videoUrl": "https://www.youtube.com/embed/l128tW1H5a8",
+    "videoTitle": "Urinary System, Part 1: Crash Course Anatomy & Physiology #38"
   },
   {
     "id": 21,
     "module": "Module 4: Human Body Systems",
     "title": "Reproductive System",
     "pageNo": 146,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-21.svg",
+    "imageCaption": "Female & Male Reproductive Anatomy, Estrogen/Androgen Effects on Skin & Hair, and Pregnancy Contraindications",
+    "videoUrl": "https://www.youtube.com/embed/_7rsH2loIY8",
+    "videoTitle": "The Reproductive System: How Gonads Go (Crash Course Biology #34)"
   },
   {
     "id": 22,
     "module": "Module 4: Human Body Systems",
     "title": "Endocrine System",
     "pageNo": 148,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-22.svg",
+    "imageCaption": "Major Ductless Glands (Pituitary, Thyroid, Adrenal, Pancreas, Gonads) & Hormonal Effects on Skin & Hair",
+    "videoUrl": "https://www.youtube.com/embed/eWHH9je2zG4",
+    "videoTitle": "Endocrine System, Part 1 - Glands & Hormones: Crash Course A&P #23"
   },
   {
     "id": 23,
     "module": "Module 5: Products & Massage Therapy",
     "title": "Basic Product Knowledge",
     "pageNo": 150,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-23.svg",
+    "imageCaption": "6-Step Skincare Routine Order, Humectants/Emollients/Occlusives, and Face Mask Selection by Skin Type",
+    "videoUrl": "https://www.youtube.com/embed/17WjY5g84kE",
+    "videoTitle": "How To Layer Skincare Products Properly (Order & Product Knowledge)"
   },
   {
     "id": 24,
     "module": "Module 5: Products & Massage Therapy",
     "title": "Theory of Massage",
     "pageNo": 158,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-24.svg",
+    "imageCaption": "Upward & Outward Facial Massage Map + The 5 Classic Movements: Effleurage, Petrissage, Friction, Tapotement & Vibration",
+    "videoUrl": "https://www.youtube.com/embed/5GwDtzQNfos",
+    "videoTitle": "Massage Techniques Every Therapist Must Master — Effleurage to Tapotement"
   },
   {
     "id": 25,
     "module": "Module 6: Electrotherapy & Beauty Machines",
     "title": "Electrotherapy",
     "pageNo": 163,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-25.svg",
+    "imageCaption": "Electrical Current Waveforms (DC, AC, Pulsed), Key Terms (Volt, Amp, Ohm, Watt) & Universal Contraindications",
+    "videoUrl": "https://www.youtube.com/embed/xYz9Jh7O4wQ",
+    "videoTitle": "Electrotherapy & Facial Beauty Devices Overview (Microcurrent, RF, LED)"
   },
   {
     "id": 26,
     "module": "Module 6: Electrotherapy & Beauty Machines",
     "title": "Brushing Unit",
     "pageNo": 170,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-26.svg",
+    "imageCaption": "Rotary Brushing Unit Parts, 5 Brush Attachments, Step-by-Step Salon Technique & Contraindications",
+    "videoUrl": "https://www.youtube.com/embed/4XZrGroKH1s",
+    "videoTitle": "Facial Using Brushing Unit Device — Step-by-Step Training Demo (NIMI)"
   },
   {
     "id": 27,
     "module": "Module 6: Electrotherapy & Beauty Machines",
     "title": "Steamer and Ozone",
     "pageNo": 172,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-27.svg",
+    "imageCaption": "Facial Vapozone Structure, Safe 15–18 inch Distance, Timing Table by Skin Type & Ozone (O₃) Guidelines",
+    "videoUrl": "https://www.youtube.com/embed/iS6_J_N4kG8",
+    "videoTitle": "How to Use Professional Ozone Facial Steamer (Step-by-Step Demo)"
   },
   {
     "id": 28,
     "module": "Module 6: Electrotherapy & Beauty Machines",
     "title": "High Frequency",
     "pageNo": 175,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-28.svg",
+    "imageCaption": "Argon (Violet/Acne) vs. Neon (Orange/Aging) Electrodes, Direct vs. Indirect (Viennese) Method & Safety Rules",
+    "videoUrl": "https://www.youtube.com/embed/3lsqDHw4aCk",
+    "videoTitle": "High Frequency Facial Demonstration for Clear Skin"
   },
   {
     "id": 29,
     "module": "Module 6: Electrotherapy & Beauty Machines",
     "title": "Galvanic",
     "pageNo": 182,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-29.svg",
+    "imageCaption": "Galvanic Current (DC): Desincrustation (Cathode − Alkaline) vs. Iontophoresis (Anode + Acidic Penetration)",
+    "videoUrl": "https://www.youtube.com/embed/3EnDt4-eg9M",
+    "videoTitle": "Tutorial: Galvanic Facial Treatment — Step by Step"
   },
   {
     "id": 30,
     "module": "Module 6: Electrotherapy & Beauty Machines",
     "title": "Vacuum",
     "pageNo": 189,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-30.svg",
+    "imageCaption": "3 Glass Ventouse Cups, Thumb Release Hole Safety, Lymphatic Gliding Technique & Contraindications",
+    "videoUrl": "https://www.youtube.com/embed/Dw3zpqMebFE",
+    "videoTitle": "Vacuum Suction / Cupping Facial & Lymphatic Drainage Demonstration"
   },
   {
     "id": 31,
     "module": "Module 6: Electrotherapy & Beauty Machines",
     "title": "Faradic",
     "pageNo": 193,
-    "imageUrl": "",
-    "imageCaption": "",
-    "videoUrl": "",
-    "videoTitle": ""
+    "imageUrl": "/images/ch-31.svg",
+    "imageCaption": "Faradic (EMS) Facial Motor Point Pad Placement, Passive Muscle Contraction Toning & Safety Contraindications",
+    "videoUrl": "https://www.youtube.com/embed/bzJzMspY4Jc",
+    "videoTitle": "Faradic Facial Treatment Demo for Beauty Therapy Students"
   }
 ]

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Chapter 31: Faradic Current Machine">
+  <rect width="960" height="720" fill="#ffffff" />
+  <rect x="0" y="0" width="960" height="92" fill="#fdf2f8" />
+  <text x="480" y="44" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#831843">Chapter 31: Faradic Current (EMS)</text>
+  <text x="480" y="72" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#9d174d">Interrupted Direct Current for Passive Facial Muscle Toning &amp; Lifting (Page 193)</text>
+
+  <!-- Left: Facial Motor Point Pad Placement -->
+  <g transform="translate(36, 118)" font-family="Inter, Arial, sans-serif">
+    <rect width="416" height="474" rx="20" fill="#fff1f2" stroke="#f9a8d4" stroke-width="2" />
+    <text x="208" y="34" text-anchor="middle" font-size="17" font-weight="800" fill="#831843">Facial Motor Points (Pad Placement)</text>
+    <!-- Head Silhouette -->
+    <path d="M208,64 C138,64 100,120 106,204 C112,282 158,338 208,342 C258,338 304,282 310,204 C316,120 278,64 208,64 Z" fill="#fde2d2" stroke="#9d174d" stroke-width="2.5" />
+    <path d="M156,322 L146,406 L90,432 L326,432 L270,406 L260,322 Z" fill="#fde2d2" stroke="#9d174d" stroke-width="2.5" />
+    <!-- Eyes & Lips -->
+    <ellipse cx="166" cy="182" rx="20" ry="7" fill="#ffffff" stroke="#64748b" stroke-width="2" />
+    <ellipse cx="250" cy="182" rx="20" ry="7" fill="#ffffff" stroke="#64748b" stroke-width="2" />
+    <path d="M180,278 Q208,288 236,278" fill="none" stroke="#be123c" stroke-width="2.5" />
+
+    <!-- Electrode Pad Pairs (Red + / Black -) -->
+    <g stroke="#ffffff" stroke-width="2">
+      <!-- Forehead (Frontalis) -->
+      <circle cx="168" cy="118" r="11" fill="#dc2626" /><circle cx="248" cy="118" r="11" fill="#1e293b" />
+      <!-- Cheeks (Zygomaticus) -->
+      <circle cx="136" cy="222" r="11" fill="#dc2626" /><circle cx="280" cy="222" r="11" fill="#dc2626" />
+      <!-- Jawline (Masseter / Buccinator) -->
+      <circle cx="144" cy="272" r="11" fill="#1e293b" /><circle cx="272" cy="272" r="11" fill="#1e293b" />
+      <!-- Chin / Neck -->
+      <circle cx="176" cy="346" r="10" fill="#dc2626" /><circle cx="240" cy="346" r="10" fill="#1e293b" />
+    </g>
+    <!-- Lift Direction Arrows -->
+    <path d="M136,262 L136,236" stroke="#059669" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M280,262 L280,236" stroke="#059669" stroke-width="3.5" stroke-linecap="round" />
+
+    <text x="208" y="456" text-anchor="middle" font-size="12" font-weight="700" fill="#831843">Red (+) = Origin / Support  |  Black (−) = Motor Point (Belly)</text>
+  </g>
+
+  <!-- Right: How Faradic Works & Safety -->
+  <g transform="translate(476, 118)" font-family="Inter, Arial, sans-serif">
+    <rect width="448" height="236" rx="20" fill="#ffffff" stroke="#f9a8d4" stroke-width="2" />
+    <text x="22" y="34" font-size="18" font-weight="800" fill="#831843">How Faradic (Non-Surgical Lift) Works</text>
+    <g font-size="13.5" fill="#334155">
+      <text x="22" y="66">• Uses <tspan font-weight="700" fill="#be185d">Interrupted Direct Current</tspan> (surged pulses)</text>
+      <text x="22" y="96">• Causes passive <tspan font-weight="700">Isotonic Muscle Contraction</tspan> &amp; relaxation</text>
+      <text x="22" y="126">• Rest period prevents lactic acid buildup &amp; muscle fatigue</text>
+      <text x="22" y="156">• <tspan font-weight="700" fill="#047857">Benefits:</tspan> Lifts sagging jowls/cheeks, improves muscle tone,</text>
+      <text x="34" y="176">boosts blood/lymph flow, softens expression lines</text>
+      <text x="22" y="210" font-weight="700" fill="#9d174d">• Typical Course: 15–20 mins • 10–12 sessions for lasting lift</text>
+    </g>
+
+    <rect y="256" width="448" height="218" rx="20" fill="#fef2f2" stroke="#fca5a5" stroke-width="2" />
+    <text x="22" y="290" font-size="18" font-weight="800" fill="#991b1b">Procedure Rules &amp; Contraindications</text>
+    <g font-size="13" fill="#7f1d1d">
+      <text x="22" y="320" fill="#1e293b">✓ Always apply <tspan font-weight="700">Water-Based Conductive Gel</tspan> under pads</text>
+      <text x="22" y="346" fill="#1e293b">✓ Increase intensity slowly until visible gentle twitch appears</text>
+      <text x="22" y="376" font-weight="700">✗ NEVER place pads over Thyroid (front of throat) or Eyes!</text>
+      <text x="22" y="404">✗ Avoid in: Pregnancy, Pacemaker, Metal plates/braces,</text>
+      <text x="34" y="424">Epilepsy, Bell's Palsy, Recent Botox/Fillers, Open Wounds</text>
+      <text x="22" y="454" font-weight="700">✓ Finish with soothing effleurage massage to relax muscles</text>
+    </g>
+  </g>
+
+  <rect x="36" y="618" width="888" height="72" rx="14" fill="#831843" />
+  <text x="480" y="648" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">Faradic = Passive Exercise for Muscles ("Gym Workout for the Face") using Surged Pulses!</text>
+  <text x="480" y="673" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#fbcfe8">Motor Point = The spot on a muscle belly where electrical stimulation triggers the strongest contraction</text>
+</svg>

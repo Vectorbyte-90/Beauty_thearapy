@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Chapter 26: Brushing Unit (Rotary Brush Machine)">
+  <rect width="960" height="720" fill="#ffffff" />
+  <rect x="0" y="0" width="960" height="92" fill="#f0fdfa" />
+  <text x="480" y="44" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#115e59">Chapter 26: Brushing Unit (Rotary Brush)</text>
+  <text x="480" y="72" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#0f766e">Mechanical Exfoliation Machine, Brush Attachments &amp; Technique (Page 170)</text>
+
+  <!-- Left: Machine & Handpiece Diagram -->
+  <g transform="translate(40, 120)">
+    <rect width="390" height="474" rx="20" fill="#f0fdfa" stroke="#99f6e4" stroke-width="2" />
+    <text x="195" y="34" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="800" fill="#115e59">Rotary Brushing Unit Parts</text>
+    <!-- Base Control Box -->
+    <rect x="52" y="70" width="180" height="120" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="3" />
+    <circle cx="102" cy="128" r="24" fill="#ccfbf1" stroke="#0d9488" stroke-width="3" />
+    <line x1="102" y1="128" x2="116" y2="112" stroke="#115e59" stroke-width="3.5" stroke-linecap="round" />
+    <rect x="148" y="106" width="60" height="22" rx="6" fill="#0d9488" />
+    <text x="178" y="121" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#ffffff">FWD / REV</text>
+    <rect x="148" y="140" width="60" height="22" rx="6" fill="#e2e8f0" />
+    <text x="178" y="155" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#334155">POWER</text>
+    <text x="102" y="172" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f766e">Speed Dial</text>
+
+    <!-- Coiled Cord -->
+    <path d="M232,140 Q276,140 276,204 Q276,250 220,264" fill="none" stroke="#475569" stroke-width="4" />
+
+    <!-- Handpiece & Rotating Head -->
+    <rect x="106" y="254" width="136" height="40" rx="18" fill="#0d9488" stroke="#115e59" stroke-width="2.5" />
+    <rect x="76" y="264" width="30" height="20" rx="4" fill="#94a3b8" />
+    <!-- Brush Head -->
+    <ellipse cx="66" cy="274" rx="18" ry="42" fill="#fde68a" stroke="#b45309" stroke-width="2.5" />
+    <!-- Rotation Arrows -->
+    <path d="M52,216 A32,32 0 0,1 88,224" fill="none" stroke="#e11d48" stroke-width="3" />
+    <polygon points="92,226 80,226 86,216" fill="#e11d48" />
+
+    <!-- 5 Brush Attachments Legend -->
+    <g transform="translate(26, 336)" font-family="Inter, Arial, sans-serif">
+      <text x="0" y="0" font-size="14" font-weight="800" fill="#115e59">5 Standard Attachments:</text>
+      <circle cx="24" cy="36" r="18" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+      <text x="52" y="34" font-size="12.5" font-weight="700" fill="#1e293b">Large Soft Brush — Cheeks, forehead, neck</text>
+      <text x="52" y="50" font-size="11.5" fill="#64748b">Medium/Small Brush — Around nose &amp; chin</text>
+      <circle cx="24" cy="88" r="18" fill="#fbcfe8" stroke="#be185d" stroke-width="2" />
+      <text x="52" y="86" font-size="12.5" font-weight="700" fill="#1e293b">Foam Sponge Head — Delicate/sensitive skin</text>
+      <text x="52" y="102" font-size="11.5" fill="#64748b">Pumice Stone Head — Thickened/calloused skin</text>
+    </g>
+  </g>
+
+  <!-- Right: Procedure, Benefits & Contraindications -->
+  <g transform="translate(458, 120)" font-family="Inter, Arial, sans-serif">
+    <rect width="462" height="236" rx="20" fill="#ffffff" stroke="#99f6e4" stroke-width="2" />
+    <text x="22" y="34" font-size="18" font-weight="800" fill="#115e59">Step-by-Step Salon Procedure</text>
+    <g font-size="13.5" fill="#334155">
+      <text x="22" y="66">1. Pre-cleanse skin &amp; apply lightweight cleanser or scrub</text>
+      <text x="22" y="96">2. Dampen the sterilized brush head in warm water</text>
+      <text x="22" y="126">3. Start on LOW speed; glide gently upward &amp; outward</text>
+      <text x="22" y="156">4. Never press hard or hold brush in one spot (2–3 min total)</text>
+      <text x="22" y="186">5. Remove residue with warm damp sponges &amp; apply toner</text>
+      <text x="22" y="216" font-weight="700" fill="#0f766e">6. Wash brush with soap &amp; disinfect in Barbicide/UV after use</text>
+    </g>
+
+    <rect y="256" width="462" height="218" rx="20" fill="#fff1f2" stroke="#fda4af" stroke-width="2" />
+    <text x="22" y="290" font-size="18" font-weight="800" fill="#881337">Benefits &amp; Contraindications</text>
+    <text x="22" y="322" font-size="13.5" font-weight="700" fill="#047857">✓ Benefits:</text>
+    <text x="22" y="344" font-size="13" fill="#334155">Deep mechanical exfoliation • Unclogs pores • Stimulates circulation</text>
+    <text x="22" y="380" font-size="13.5" font-weight="700" fill="#b91c1c">✗ Avoid / Contraindications:</text>
+    <text x="22" y="402" font-size="13" fill="#7f1d1d">• Active pustular acne (spreads bacteria!)</text>
+    <text x="22" y="424" font-size="13" fill="#7f1d1d">• Couperose / broken capillaries, rosacea, sunburn</text>
+    <text x="22" y="446" font-size="13" fill="#7f1d1d">• Thin, fragile, or freshly peeled/retinol-sensitized skin</text>
+  </g>
+
+  <rect x="40" y="618" width="880" height="72" rx="14" fill="#115e59" />
+  <text x="480" y="648" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">Golden Rule: Never use a dry brush on dry skin — always keep skin lubricated with cleanser/water!</text>
+  <text x="480" y="673" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#99f6e4">Always tie back client's hair in a headband so strands don't tangle in the rotating shaft</text>
+</svg>
