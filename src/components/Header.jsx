@@ -11,8 +11,8 @@ export default function Header({
   isLoading,
 }) {
   return (
-    <header className="sticky top-0 z-30 border-b border-rose-100 bg-white/95 backdrop-blur-md">
-      <div className="flex items-center gap-2.5 px-3 py-2.5 sm:px-4">
+    <header className="safe-top safe-x shrink-0 z-30 border-b border-rose-100 bg-white">
+      <div className="flex items-center gap-2 px-3 py-2.5 sm:px-4">
         <button
           type="button"
           onClick={onOpenDrawer}

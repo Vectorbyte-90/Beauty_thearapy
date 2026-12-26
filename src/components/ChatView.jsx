@@ -63,7 +63,7 @@ export default function ChatView({
   return (
     <div className="flex min-h-0 flex-1 flex-col">
       {/* Scrollable Lesson & Chat Area */}
-      <div ref={scrollContainerRef} className="flex-1 overflow-y-auto px-3 pb-4 pt-3 sm:px-5">
+      <div ref={scrollContainerRef} className="safe-x flex-1 overflow-y-auto px-3 pb-4 pt-3 sm:px-5">
         <div className="mx-auto max-w-2xl space-y-3.5">
           {/* Media Card at Top of Lesson */}
           <MediaCard chapter={chapter} />
@@ -156,7 +156,7 @@ export default function ChatView({
       </div>
 
       {/* Sticky Bottom Action Bar & Message Composer */}
-      <div className="safe-bottom border-t border-rose-100 bg-white/95 backdrop-blur-md">
+      <div className="safe-bottom safe-x shrink-0 border-t border-rose-100 bg-white/95 backdrop-blur-md">
         <div className="mx-auto max-w-2xl">
           <QuickActions
             disabled={isLoading}

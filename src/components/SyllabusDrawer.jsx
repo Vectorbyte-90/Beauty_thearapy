@@ -50,9 +50,9 @@ export default function SyllabusDrawer({
   };
 
   const drawerContent = (
-    <div className="flex h-full flex-col bg-white">
+    <div className="flex h-full flex-col bg-white safe-left">
       {/* Drawer Header */}
-      <div className="border-b border-rose-100 bg-gradient-to-br from-rose-900 via-rose-800 to-pink-800 px-4 pb-4 pt-5 text-white">
+      <div className="safe-top-drawer border-b border-rose-100 bg-gradient-to-br from-rose-900 via-rose-800 to-pink-800 px-4 pb-4 text-white">
         <div className="flex items-start justify-between gap-2">
           <div className="flex items-center gap-2.5">
             <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/15 backdrop-blur-sm">
@@ -106,7 +106,7 @@ export default function SyllabusDrawer({
       </div>
 
       {/* Grouped Topics List */}
-      <nav aria-label="Course syllabus" className="flex-1 overflow-y-auto px-2.5 py-2">
+      <nav aria-label="Course syllabus" className="safe-bottom flex-1 overflow-y-auto px-2.5 py-2">
         {filteredGroups.length === 0 ? (
           <p className="px-3 py-8 text-center text-sm text-slate-500">
             No chapters match "{searchQuery}".

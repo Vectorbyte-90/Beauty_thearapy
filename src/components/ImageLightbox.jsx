@@ -31,7 +31,8 @@ export default function ImageLightbox({ isOpen, src, alt, caption, onClose }) {
       className="fixed inset-0 z-50 flex flex-col bg-slate-950/95 text-white backdrop-blur-sm"
     >
       {/* Top Controls */}
-      <div className="flex items-center justify-between border-b border-white/10 px-4 py-3">
+      <div className="safe-top safe-x border-b border-white/10">
+        <div className="flex items-center justify-between px-4 py-3">
         <div className="flex items-center gap-1.5">
           <button
             type="button"
@@ -74,6 +75,7 @@ export default function ImageLightbox({ isOpen, src, alt, caption, onClose }) {
         >
           <X className="h-5 w-5" />
         </button>
+        </div>
       </div>
 
       {/* Scrollable / Zoomable Viewport */}
@@ -93,7 +95,7 @@ export default function ImageLightbox({ isOpen, src, alt, caption, onClose }) {
       </div>
 
       {/* Caption Bar */}
-      <div className="border-t border-white/10 bg-slate-900/90 px-4 py-3 text-center">
+      <div className="safe-bottom safe-x border-t border-white/10 bg-slate-900/90 px-4 py-3 text-center">
         <p className="text-xs font-medium text-slate-200 sm:text-sm">
           {caption || alt}
         </p>
