@@ -1,12 +1,12 @@
 # Beauty Therapy & Cosmetology AI Tutor
 
-A mobile-first interactive AI Tutor Progressive Web App (PWA) built with React, Vite, Tailwind CSS, and the Google Gemini API (`gemini-2.5-flash`) for the 31-chapter Beauty Therapy & Cosmetology syllabus.
+A mobile-first interactive AI Tutor Progressive Web App (PWA) built with React, Vite, Tailwind CSS, and the Google Gemini API (`gemini-3.5-flash`) for the 31-chapter Beauty Therapy & Cosmetology syllabus.
 
 ## Features
 
 - **31-Chapter Collapsible Mobile Drawer:** Organized into 6 modules matching the course syllabus with exact page numbers, topic search, progress bar, and `localStorage` completion checkboxes.
 - **Lesson Media Cards & Tap-to-Zoom Lightbox:** Displays chapter anatomy/machine diagrams with pinch/tap zoom and responsive 16:9 lazy-loaded YouTube embeds. Chapters without custom media automatically show compact **Search Diagram** (Google Images) and **Watch Demo** (YouTube) buttons.
-- **Nepali-Speaking AI Tutor (`gemini-2.5-flash`):** Explains every topic in clear, everyday Nepali (Devanagari script) while keeping technical, anatomy, machine, and exam terms in English, ending every explanation with a quick check-in quiz question.
+- **Nepali-Speaking AI Tutor (`gemini-3.5-flash`):** Explains every topic in clear, everyday Nepali (Devanagari script) while keeping technical, anatomy, machine, and exam terms in English, ending every explanation with a quick check-in quiz question.
 - **One-Tap Action Buttons:** `नेपालीमा बुझाउनुस्`, `Salon Example`, `Exam Notes (EN)`, and `Quiz Me`.
 - **Voice Note Listen Button (TTS):** Uses the Web Speech API (`ne-NP` / `hi-IN`) so students can listen to explanations aloud.
 - **PWA Support:** Includes `manifest.json`, mobile viewport meta tags, app icons, and service worker for **Add to Home Screen**.

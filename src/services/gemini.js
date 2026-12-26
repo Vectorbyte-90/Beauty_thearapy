@@ -1,6 +1,11 @@
 import { GoogleGenAI } from '@google/genai';
 
-const MODEL_NAME = 'gemini-2.5-flash';
+const MODEL_FALLBACKS = [
+  import.meta.env.VITE_GEMINI_MODEL?.trim(),
+  'gemini-3.5-flash',
+  'gemini-3.5-flash-lite',
+  'gemini-flash-latest',
+].filter(Boolean);
 
 export function getApiKey() {
   const raw = import.meta.env.VITE_GEMINI_API_KEY;
@@ -49,20 +54,42 @@ export async function sendTutorMessage({ chapter, history = [], userMessage }) {
     },
   ];
 
-  const response = await ai.models.generateContent({
-    model: MODEL_NAME,
-    contents,
-    config: {
-      systemInstruction: buildSystemPrompt(chapter),
-      temperature: 0.7,
-    },
-  });
+  let lastError = null;
 
-  const text = response?.text?.trim();
-  if (!text) {
-    throw new Error('EMPTY_RESPONSE');
+  for (const model of MODEL_FALLBACKS) {
+    try {
+      const response = await ai.models.generateContent({
+        model,
+        contents,
+        config: {
+          systemInstruction: buildSystemPrompt(chapter),
+          temperature: 0.7,
+        },
+      });
+
+      const text = response?.text?.trim();
+      if (text) return text;
+      lastError = new Error('EMPTY_RESPONSE');
+    } catch (error) {
+      lastError = error;
+      console.error(`[Gemini] Model "${model}" failed:`, error);
+      const status = error?.status;
+      const msg = String(error?.message || '').toLowerCase();
+      // Retry next fallback model on 404/NOT_FOUND, 429 rate limit, or 503 overload
+      const isRetryable =
+        status === 404 ||
+        status === 429 ||
+        status === 503 ||
+        msg.includes('not_found') ||
+        msg.includes('no longer available') ||
+        msg.includes('overloaded');
+      if (!isRetryable) {
+        throw error;
+      }
+    }
   }
-  return text;
+
+  throw lastError || new Error('EMPTY_RESPONSE');
 }
 
 export async function generateChapterGreeting(chapter) {

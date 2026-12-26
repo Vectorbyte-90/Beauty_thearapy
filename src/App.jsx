@@ -45,6 +45,7 @@ export default function App() {
   const { isSupported: speechSupported, speakingId, toggleSpeak, stop: stopSpeech } = useSpeech();
   const requestCounterRef = useRef(0);
   const greetingInFlightRef = useRef(new Set());
+  const autoRetriedRef = useRef(new Set());
 
   const chapterIndex = useMemo(() => {
     const idx = chapters.findIndex((ch) => ch.id === activeChapterId);
@@ -68,14 +69,30 @@ export default function App() {
     [setChatsByChapter]
   );
 
-  // Trigger automatic Nepali greeting when opening a chapter with no messages yet
+  // Trigger automatic Nepali greeting when opening a chapter with no valid messages yet
   useEffect(() => {
     if (!activeChapter) return;
     const key = String(activeChapter.id);
     const existing = chatsByChapter[key];
+    const hasOnlyOfflineIntro =
+      existing && existing.length === 1 && existing[0].isOfflineIntro;
+    const hasRecoverableError =
+      existing &&
+      existing.length === 1 &&
+      existing[0].isError &&
+      !autoRetriedRef.current.has(key);
 
-    if (existing && existing.length > 0) return;
+    if (
+      existing &&
+      existing.length > 0 &&
+      !(apiConfigured && (hasOnlyOfflineIntro || hasRecoverableError))
+    ) {
+      return;
+    }
     if (greetingInFlightRef.current.has(key)) return;
+    if (hasRecoverableError) {
+      autoRetriedRef.current.add(key);
+    }
 
     if (!apiConfigured) {
       setChatsByChapter((prev) => {
@@ -102,7 +119,10 @@ export default function App() {
     generateChapterGreeting(activeChapter)
       .then((replyText) => {
         setChatsByChapter((prev) => {
-          if (prev[key] && prev[key].length > 0) return prev;
+          const curr = prev[key];
+          const currIsPlaceholder =
+            curr && curr.length === 1 && (curr[0].isOfflineIntro || curr[0].isError);
+          if (curr && curr.length > 0 && !currIsPlaceholder) return prev;
           return {
             ...prev,
             [key]: [
@@ -117,7 +137,10 @@ export default function App() {
       })
       .catch((error) => {
         setChatsByChapter((prev) => {
-          if (prev[key] && prev[key].length > 0) return prev;
+          const curr = prev[key];
+          const currIsPlaceholder =
+            curr && curr.length === 1 && (curr[0].isOfflineIntro || curr[0].isError);
+          if (curr && curr.length > 0 && !currIsPlaceholder) return prev;
           return {
             ...prev,
             [key]: [
