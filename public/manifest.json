@@ -1,0 +1,27 @@
+{
+  "name": "Beauty Therapy & Cosmetology AI Tutor",
+  "short_name": "Beauty Tutor",
+  "description": "Mobile-first Nepali-speaking AI Tutor for the 31-chapter Beauty Therapy & Cosmetology course.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fff1f2",
+  "theme_color": "#9d174d",
+  "lang": "ne",
+  "categories": ["education", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
